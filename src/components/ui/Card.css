@@ -1,0 +1,83 @@
+.card {
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.card-sm {
+  padding: 14px;
+}
+
+.card-md {
+  padding: 20px;
+}
+
+.card-lg {
+  padding: 28px;
+}
+
+.card-hover:hover {
+  transform: translateY(-3px);
+  border-color: rgba(251, 191, 36, 0.35);
+}
+
+.stat-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+}
+
+.stat-accent-yellow::before {
+  background: linear-gradient(90deg, var(--yellow), var(--red));
+}
+
+.stat-accent-red::before {
+  background: linear-gradient(90deg, var(--red), var(--yellow));
+}
+
+.stat-accent-green::before {
+  background: linear-gradient(90deg, #22c55e, var(--yellow));
+}
+
+.stat-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.stat-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(251, 191, 36, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--yellow);
+}
+
+.stat-trend {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #4ade80;
+}
+
+.stat-value {
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-bottom: 4px;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: var(--gray-400);
+  font-weight: 500;
+}

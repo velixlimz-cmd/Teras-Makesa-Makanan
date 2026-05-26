@@ -1,0 +1,76 @@
+.reports-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.export-btns {
+  display: flex;
+  gap: 8px;
+}
+
+.period-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.period-tabs button {
+  padding: 10px 20px;
+  border-radius: 12px;
+  border: 1px solid var(--glass-border);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--gray-400);
+  font-weight: 600;
+  font-size: 0.875rem;
+  transition: all var(--transition);
+}
+
+.period-tabs button.active {
+  background: linear-gradient(135deg, var(--yellow), var(--red));
+  color: var(--black);
+  border-color: transparent;
+}
+
+.report-table {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.report-row {
+  display: grid;
+  grid-template-columns: 1.2fr 1.5fr 100px 120px;
+  gap: 12px;
+  padding: 12px 14px;
+  align-items: center;
+  font-size: 0.85rem;
+  border-radius: 10px;
+}
+
+.report-row.header {
+  font-weight: 700;
+  color: var(--gray-400);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.report-row:not(.header) {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.report-row .amount {
+  font-weight: 700;
+  color: var(--yellow);
+  text-align: right;
+}
+
+@media (max-width: 640px) {
+  .report-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+}

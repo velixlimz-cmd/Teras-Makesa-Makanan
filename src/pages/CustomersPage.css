@@ -1,0 +1,71 @@
+.customers-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.customers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.customer-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.customer-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--yellow), var(--red));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: var(--black);
+}
+
+.customer-info h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.loyal-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.65rem;
+  padding: 2px 8px;
+  background: rgba(251, 191, 36, 0.2);
+  color: var(--yellow);
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.customer-info p {
+  font-size: 0.8rem;
+  color: var(--gray-400);
+  margin-bottom: 4px;
+}
+
+.customer-info .addr {
+  font-size: 0.75rem;
+}
+
+.customer-stats {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--yellow);
+}

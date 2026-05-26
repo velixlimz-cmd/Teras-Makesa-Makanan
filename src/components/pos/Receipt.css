@@ -1,0 +1,65 @@
+.receipt {
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  max-width: 280px;
+  margin: 0 auto;
+  padding: 16px;
+  background: white;
+  color: #000;
+}
+
+.receipt-header {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.receipt-header h2 {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.receipt-header p {
+  font-size: 10px;
+}
+
+.receipt hr {
+  border: none;
+  border-top: 1px dashed #000;
+  margin: 8px 0;
+}
+
+.receipt-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  gap: 8px;
+}
+
+.receipt-row small {
+  display: block;
+  color: #555;
+}
+
+.receipt-total {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.receipt-total.grand {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.receipt-pay,
+.receipt-notes,
+.receipt-thanks {
+  text-align: center;
+  margin-top: 8px;
+  font-size: 11px;
+}
+
+.receipt-thanks {
+  margin-top: 16px;
+  font-weight: bold;
+}

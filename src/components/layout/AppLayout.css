@@ -1,0 +1,47 @@
+.app-layout {
+  min-height: 100vh;
+}
+
+.main-content {
+  margin-left: var(--sidebar-width);
+  min-height: 100vh;
+  transition: margin-left var(--transition);
+}
+
+.sidebar-is-collapsed .main-content {
+  margin-left: 72px;
+}
+
+.content-area {
+  padding-bottom: 40px;
+}
+
+.sidebar-mobile-overlay {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+  }
+
+  .sidebar-is-collapsed .main-content {
+    margin-left: 0;
+  }
+
+  .sidebar-mobile-overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 150;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity var(--transition);
+  }
+
+  .sidebar-mobile-overlay.open {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
